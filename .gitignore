@@ -1,0 +1,11 @@
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# mac
+.DS_Store
+
+# outputs
+saved_images/
