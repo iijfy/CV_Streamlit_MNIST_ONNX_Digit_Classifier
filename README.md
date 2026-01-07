@@ -1,4 +1,4 @@
-![데모 이미지](assets/demo.png)
+![MNIST](example.png)
 
 # 📝 CV_Streamlit_MNIST_ONNX_Digit_Classifier
 
